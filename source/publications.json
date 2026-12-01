@@ -1,0 +1,179 @@
+[
+  {
+    "id": "humanoid",
+    "title": "Humanoid robotics",
+    "subtitle": "Motion priors, whole-body control, and human-to-humanoid motion transfer.",
+    "papers": [
+      {
+        "title": "PDF-HR: Pose Distance Fields for Humanoid Robots",
+        "authors": "Yi Gu, Yukang Gao, Yangchen Zhou, Xingyu Chen, Yixiao Feng, Mingle Zhao, Yunyang Mo, Zhaorui Wang, Lixin Xu, Renjing Xu",
+        "meta": "NeurIPS · 2026",
+        "links": {
+          "Paper": "https://arxiv.org/abs/2602.04851",
+          "Project": "https://gaoyukang33.github.io/PDF-HR/",
+          "Code": "https://github.com/gaoyukang33/PDF_HR"
+        },
+        "thumbnail": "assets/publications/pdf-hr.webp",
+        "thumbnail_alt": "Pose distance field and humanoid pose manifold (right part of the project pipeline)."
+      },
+      {
+        "title": "PFM-HR: Pose Flow Matching for Humanoid Robots",
+        "authors": "Yukang Gao, Yi Gu, Yangchen Zhou, Xingyu Chen, Zhaorui Wang, Fanghai Zhang, Hanyang Cao, Zhengyang Shen, Ji Ma, Runhan Zhang, Lei Han, Renjing Xu",
+        "meta": "AAAI · 2027",
+        "links": {
+          "Paper": "https://arxiv.org/abs/2608.03227",
+          "Project": "https://gaoyukang33.github.io/PFM-HR.web/",
+          "Code": "https://github.com/gaoyukang33/PFM-HR"
+        },
+        "thumbnail": "assets/publications/pfm-hr.webp",
+        "thumbnail_alt": "Humanoid robot mid-backflip in the PFM-HR comparison demo."
+      },
+      {
+        "title": "Learning Context-Aware Motion Priors for Humanoid Control",
+        "authors": "Yunyang Mo, Yi Gu, Yangchen Zhou, Hanyang Cao, Renjing Xu",
+        "meta": "arXiv · 2026",
+        "links": {
+          "Paper": "https://arxiv.org/abs/2608.03234"
+        },
+        "thumbnail": "assets/publications/cmp.webp",
+        "thumbnail_alt": "Steering motion comparison between CMP-AMP and AMP (Fig. 3 excerpt)."
+      },
+      {
+        "title": "Unified Motion Retargeting for Humanoids with Learned Point Cloud Correspondence",
+        "authors": "Hanyang Cao, Yuetong Fang, Taesoo Kwon, Runyi Yu, Ji Ma, Jing Tan, Yangchen Zhou, Baoze Du, Yi Gu, Yukang Gao, Ruoli Dai, Lei Han, Renjing Xu",
+        "meta": "arXiv · 2026",
+        "links": {
+          "Paper": "https://arxiv.org/abs/2609.02134",
+          "Project": "https://hanyang9.github.io/UMR/",
+          "Code": "https://github.com/hanyang9/UMR"
+        },
+        "thumbnail": "assets/publications/umr.webp",
+        "thumbnail_alt": "SMPL-X and G1 tennis-racket surface correspondences."
+      },
+      {
+        "title": "A Scalable Whole-body Motion Transfer via Implicit Kinodynamic Motion Retargeting",
+        "authors": "Xingyu Chen, Hanyu Wu, Sikai Wu, Mingliang Zhou, Diyun Xiang, Haodong Zhang, Yangchen Zhou, Yukang Gao, Yi Gu, Renjing Xu",
+        "meta": "RSS RoboData Workshop · 2026",
+        "links": {
+          "Paper": "https://arxiv.org/abs/2509.15443",
+          "Project": "https://cybercal.github.io/webpage.ikmr/",
+          "Code": "https://github.com/Cybercal/IKMR/"
+        },
+        "thumbnail": "assets/publications/ikmr.webp",
+        "thumbnail_alt": "Human reference motion alongside real humanoid robot tracking."
+      }
+    ]
+  },
+  {
+    "id": "hands",
+    "title": "4D hand reconstruction",
+    "subtitle": "Hand motion, dense spatiotemporal reconstruction, and hand–object interaction.",
+    "papers": [
+      {
+        "title": "HandFlow: Fully Generative 4D Hand Recovery with Flow Matching",
+        "authors": "Mingxi Xu, Bowen Duan, Yi Gu, Zhengyang Shen, Renjing Xu, Yutao Yue",
+        "meta": "arXiv · 2026",
+        "links": {
+          "Paper": "https://arxiv.org/abs/2607.11221",
+          "Project": "https://mxxu00.github.io/HandFlow/",
+          "Code": "https://github.com/mxxu00/HandFlow"
+        },
+        "thumbnail": "assets/publications/handflow.webp",
+        "thumbnail_alt": "Video inputs and generative hand mesh motion sequences."
+      },
+      {
+        "title": "HandQuery: Dense Vertex Queries for Multi-View 4D Hand Reconstruction",
+        "authors": "Yi Gu, Xuanhua Chen, Yupei Zeng, Hanyang Cao, Mingxi Xu, Yukang Gao, Yangchen Zhou, Fanghai Zhang, Weiming Zhang, Jiaxu Wang, Kang Du, Zhengyang Shen, Renjing Xu",
+        "meta": "arXiv · 2026",
+        "links": {
+          "Paper": "https://arxiv.org/abs/2611.36369",
+          "Project": "https://reconworldlab.github.io/handquery/",
+          "Code": "https://github.com/ReconWorldLab/handquery"
+        },
+        "thumbnail": "assets/publications/handquery.webp",
+        "thumbnail_alt": "Counter-Strike 2 teaser: reconstructed hand meshes and an input camera view."
+      },
+      {
+        "title": "High-Fidelity 4D Hand-Object Capture via Multi-View Spatiotemporal Tracking and Physics-Aware Gaussians",
+        "authors": "Bo Peng, Xu Chen, Yi Gu, Hidenobu Matsuki, Mingsong Dou, Jingjing Shen, Deying Kong, Juyong Zhang, Zhengyang Shen",
+        "meta": "arXiv · 2026",
+        "links": {
+          "Paper": "https://arxiv.org/abs/2606.15908",
+          "Project": "https://zyshen021.github.io/HOSTPG/"
+        },
+        "thumbnail": "assets/publications/hostpg.webp",
+        "thumbnail_alt": "Hand and object mesh reconstruction overlay from calibrated multiview capture."
+      }
+    ]
+  },
+  {
+    "id": "vision",
+    "title": "3D vision & perception",
+    "subtitle": "Other selected work on LiDAR perception, neural fields, and geometry reconstruction.",
+    "papers": [
+      {
+        "title": "Learning Moving-Object Tracking with FMCW LiDAR",
+        "authors": "Yi Gu, Hongzhi Cheng, Kafeng Wang, Dejing Dou, Chengzhong Xu, Hui Kong",
+        "meta": "IROS · 2022",
+        "links": {
+          "Paper": "https://arxiv.org/abs/2203.00959"
+        },
+        "thumbnail": "assets/publications/fmcw.webp",
+        "thumbnail_alt": "Colored LiDAR moving-object trajectories, ground truth and proposed tracking (Fig. 4 excerpt)."
+      },
+      {
+        "title": "MaskRange: A Mask-classification Model for Range-view based LiDAR Segmentation",
+        "authors": "Yi Gu, Yuming Huang, Chengzhong Xu, Hui Kong",
+        "meta": "arXiv · 2022",
+        "links": {
+          "Paper": "https://arxiv.org/abs/2206.12073"
+        },
+        "thumbnail": "assets/publications/maskrange.webp",
+        "thumbnail_alt": "Road images and range-view semantic segmentation comparisons (Fig. 4 excerpt)."
+      },
+      {
+        "title": "Why Semantics Matters: A Deep Study on Semantic Particle-Filtering Localization in a LiDAR Semantic Pole Map",
+        "authors": "Yuming Huang, Yi Gu, Chengzhong Xu, Hui Kong",
+        "meta": "IEEE Transactions on Field Robotics · 2024",
+        "links": {
+          "Paper": "https://arxiv.org/abs/2305.14038",
+          "Journal": "https://doi.org/10.1109/TFR.2024.3421392"
+        },
+        "thumbnail": "assets/publications/why-semantics.webp",
+        "thumbnail_alt": "Semantic pole extraction, mapping, and particle-filter localization pipeline (Fig. 3)."
+      },
+      {
+        "title": "Sharpening Your Density Fields: Spiking Neuron Aided Fast Geometry Learning",
+        "authors": "Yi Gu, Zhaorui Wang, Renjing Xu",
+        "meta": "Eurographics Symposium on Rendering · 2025",
+        "links": {
+          "Paper": "https://doi.org/10.2312/sr.20251197"
+        },
+        "thumbnail": "assets/publications/density.webp",
+        "thumbnail_alt": "Reconstructed meshes across geometry-learning methods (Fig. 3)."
+      },
+      {
+        "title": "Robust SG-NeRF: Robust Scene Graph Aided Neural Surface Reconstruction",
+        "authors": "Yi Gu, Dongjun Ye, Zhaorui Wang, Jiaxu Wang, Jiahang Cao, Renjing Xu",
+        "meta": "ICRA · 2026",
+        "links": {
+          "Paper": "https://arxiv.org/abs/2411.13620"
+        },
+        "thumbnail": "assets/publications/rsg-nerf.webp",
+        "thumbnail_alt": "Scene graph-aided neural surface reconstruction comparisons (Fig. 5)."
+      },
+      {
+        "title": "AniMer: Animal Pose and Shape Estimation Using Family Aware Transformer",
+        "authors": "Jin Lyu, Tianyi Zhu, Yi Gu, Li Lin, Pujin Cheng, Yebin Liu, Xiaoying Tang, Liang An",
+        "meta": "CVPR · 2025",
+        "links": {
+          "Paper": "https://openaccess.thecvf.com/content/CVPR2025/html/Lyu_AniMer_Animal_Pose_and_Shape_Estimation_Using_Family_Aware_Transformer_CVPR_2025_paper.html",
+          "Project": "https://luoxue-star.github.io/AniMer_project_page/",
+          "Code": "https://github.com/luoxue-star/AniMer"
+        },
+        "thumbnail": "assets/publications/animer.webp",
+        "thumbnail_alt": "Qualitative comparisons of reconstructed animal meshes with AniMer variants and ground truth (Fig. 4 excerpt)."
+      }
+    ]
+  }
+]

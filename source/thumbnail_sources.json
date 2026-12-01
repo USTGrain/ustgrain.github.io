@@ -1,0 +1,168 @@
+{
+  "pdf-hr": {
+    "source": "https://gaoyukang33.github.io/PDF-HR/static/images/pipeline.png",
+    "crop": [
+      2540,
+      0,
+      4500,
+      1558
+    ],
+    "description": "Pose distance field and humanoid pose manifold (right part of the project pipeline).",
+    "kind": "project image",
+    "thumbnail": "assets/publications/pdf-hr.webp"
+  },
+  "pfm-hr": {
+    "source": "https://gaoyukang33.github.io/PFM-HR.web/static/videos/comparison/backflip_pfmhr.mp4",
+    "crop": [
+      224,
+      278,
+      768,
+      618
+    ],
+    "description": "Humanoid robot mid-backflip in the PFM-HR comparison demo.",
+    "kind": "project video frame",
+    "timestamp_seconds": 0.7,
+    "thumbnail": "assets/publications/pfm-hr.webp"
+  },
+  "cmp": {
+    "source": "https://arxiv.org/pdf/2608.03234",
+    "kind": "paper figure",
+    "page": 5,
+    "figure": 3,
+    "clip_points": [
+      341.0,
+      54.3,
+      558.0,
+      178.0
+    ],
+    "description": "Steering motion comparison between CMP-AMP and AMP (Fig. 3 excerpt).",
+    "thumbnail": "assets/publications/cmp.webp"
+  },
+  "umr": {
+    "source": "https://hanyang9.github.io/UMR/tennis_tpose_correspondence_mesh_bound.png?v=20260909",
+    "kind": "project image",
+    "description": "SMPL-X and G1 tennis-racket surface correspondences.",
+    "thumbnail": "assets/publications/umr.webp"
+  },
+  "ikmr": {
+    "source": "https://cybercal.github.io/webpage.ikmr/static/videos/P4_480p.mp4",
+    "kind": "project video frame",
+    "timestamp_seconds": 25,
+    "crop": [
+      0,
+      45,
+      480,
+      455
+    ],
+    "description": "Human reference motion alongside real humanoid robot tracking.",
+    "thumbnail": "assets/publications/ikmr.webp"
+  },
+  "handflow": {
+    "source": "https://mxxu00.github.io/HandFlow/static/images/teaser_final.png",
+    "kind": "project teaser image",
+    "description": "Video inputs and generative hand mesh motion sequences.",
+    "thumbnail": "assets/publications/handflow.webp"
+  },
+  "handquery": {
+    "source": "https://reconworldlab.github.io/handquery/static/thumbs/02_cs2_knife.jpg",
+    "kind": "project teaser demo poster",
+    "crop": [
+      224,
+      160,
+      896,
+      580
+    ],
+    "description": "Counter-Strike 2 teaser: reconstructed hand meshes and an input camera view.",
+    "thumbnail": "assets/publications/handquery.webp"
+  },
+  "hostpg": {
+    "source": "https://zyshen021.github.io/HOSTPG/assets/videos/car.mp4",
+    "kind": "project video frame",
+    "timestamp_seconds": 8,
+    "description": "Hand and object mesh reconstruction overlay from calibrated multiview capture.",
+    "thumbnail": "assets/publications/hostpg.webp"
+  },
+  "fmcw": {
+    "source": "https://arxiv.org/pdf/2203.00959",
+    "kind": "paper figure",
+    "page": 5,
+    "figure": 4,
+    "clip_points": [
+      57.5,
+      49.0,
+      305.5,
+      220.0
+    ],
+    "description": "Colored LiDAR moving-object trajectories, ground truth and proposed tracking (Fig. 4 excerpt).",
+    "thumbnail": "assets/publications/fmcw.webp"
+  },
+  "maskrange": {
+    "source": "https://arxiv.org/pdf/2206.12073",
+    "kind": "paper figure",
+    "page": 13,
+    "figure": 4,
+    "clip_points": [
+      111.0,
+      175.0,
+      370.0,
+      333.0
+    ],
+    "description": "Road images and range-view semantic segmentation comparisons (Fig. 4 excerpt).",
+    "thumbnail": "assets/publications/maskrange.webp"
+  },
+  "density": {
+    "source": "https://diglib.eg.org/server/api/core/bitstreams/c0df8d6f-e8b5-40ab-829a-3056906655c4/content",
+    "kind": "paper figure",
+    "page": 5,
+    "figure": 3,
+    "clip_points": [
+      46.5,
+      89.5,
+      549.6,
+      417.0
+    ],
+    "description": "Reconstructed meshes across geometry-learning methods (Fig. 3).",
+    "thumbnail": "assets/publications/density.webp"
+  },
+  "rsg-nerf": {
+    "source": "https://arxiv.org/pdf/2411.13620",
+    "kind": "paper figure",
+    "page": 6,
+    "figure": 5,
+    "clip_points": [
+      66.8,
+      65.0,
+      544.5,
+      390.5
+    ],
+    "description": "Scene graph-aided neural surface reconstruction comparisons (Fig. 5).",
+    "thumbnail": "assets/publications/rsg-nerf.webp"
+  },
+  "why-semantics": {
+    "source": "https://arxiv.org/pdf/2305.14038",
+    "kind": "paper figure",
+    "page": 7,
+    "figure": 3,
+    "clip_points": [
+      52.5,
+      54.5,
+      542.5,
+      284.5
+    ],
+    "description": "Semantic pole extraction, mapping, and particle-filter localization pipeline (Fig. 3).",
+    "thumbnail": "assets/publications/why-semantics.webp"
+  },
+  "animer": {
+    "source": "https://arxiv.org/html/2412.00837v1/Qualitative_comparison_1_update.png",
+    "kind": "paper figure",
+    "figure": 4,
+    "crop": [
+      540,
+      0,
+      1158,
+      423
+    ],
+    "description": "Qualitative comparisons of reconstructed animal meshes with AniMer variants and ground truth (Fig. 4 excerpt).",
+    "thumbnail": "assets/publications/animer.webp"
+  }
+}
