@@ -164,5 +164,11 @@
     ],
     "description": "Qualitative comparisons of reconstructed animal meshes with AniMer variants and ground truth (Fig. 4 excerpt).",
     "thumbnail": "assets/publications/animer.webp"
+  },
+  "interweave": {
+    "source": "https://gaoyukang33.github.io/InterWeave.web/static/videos/teaser/scene-loop-20261202.webp",
+    "kind": "project teaser image",
+    "description": "Rendered human-object interaction in an indoor 3D scene (official project teaser).",
+    "thumbnail": "assets/publications/interweave.webp"
   }
 }
